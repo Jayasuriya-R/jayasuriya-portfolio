@@ -4,6 +4,8 @@ import { Briefcase, GraduationCap, Award, Layers, Sparkles } from "lucide-react"
 import { personal, skills, experience, education, certifications } from "../data/resume"
 import { playUiTone } from "../utils/sound"
 
+
+//new changes
 function FadeIn({ children, delay = 0, className = "" }) {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: "-70px" })
